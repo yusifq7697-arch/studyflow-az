@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:13 17 23;--card:22 27 34;--line:38 45 54;--accent:139 219 165;--fg:230 237 243}
+:root.light{--bg:246 248 250;--card:255 255 255;--line:208 215 222;--accent:26 127 78;--fg:31 35 40}
+body{@apply bg-bg text-fg antialiased;font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+.inp{@apply w-full rounded-lg bg-bg border border-line px-3 py-2 text-sm outline-none focus:border-accent}
+.btn{@apply rounded-lg bg-accent text-bg px-4 py-2 text-sm font-semibold disabled:opacity-50}
+.card{@apply rounded-xl bg-card border border-line p-4}
+.light .text-slate-200{color:#1f2328}.light .text-slate-400{color:#57606a}.light .text-slate-500{color:#6e7781}
+.light .hover\:text-slate-200:hover{color:#1f2328}
+.light .text-amber-300{color:#9a6700}.light .text-red-300,.light .text-red-400{color:#cf222e}
+.light .logo-mark{background:#0D1117;border-radius:22%;padding:12%}
